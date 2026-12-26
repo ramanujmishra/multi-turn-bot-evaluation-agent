@@ -21,7 +21,7 @@ body {{ font: 16px/1.5 system-ui, sans-serif; max-width: 860px; margin: 2rem aut
 blockquote {{ margin: .5rem 0; padding-left: .8rem; border-left: 3px solid #8888; }}
 summary {{ cursor: pointer; }}
 </style></head><body>
-<h1>Multi-Turn Evaluation Agent</h1>
+<h1>Multi-Turn Bot Evaluation Agent</h1>
 <h2>Chatbot test report</h2>
 <p>{bot}, tested on {when}</p>
 <p><strong>{summary}</strong></p>

@@ -1,4 +1,4 @@
-# Multi-Turn Evaluation Agent
+# Multi-Turn Bot Evaluation Agent
 
 Finds out whether a chatbot breaks its rules.
 
